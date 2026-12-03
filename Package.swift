@@ -2,16 +2,16 @@
 import PackageDescription
 
 let package = Package(
-    name: "InMobiCMP",
+    name: "InMobiSnapshotTestingSDK-Swift",
     platforms: [.iOS(.v12)],
     products: [
-        .library(name: "InMobiCMP", targets: ["InMobiCMP"])
+        .library(name: "InMobiSDK", targets: ["InMobiSDK"])
     ],
     targets: [
         .binaryTarget(
-            name: "InMobiCMP",
-            url: "https://choice.inmobi.com/choice-mobile-ios/InMobiCMP-iOS-v2.4.2.zip",
-            checksum: "f974e6997ce1cb4fd4b9151aac3563e2742c18aa0bbc850a91dc54ff6db3f75b"
+            name: "InMobiSDK",
+            url: "https://supply.inmobicdn.net/sdk/iOS/build/InMobi-iOS-SDK-11.6.0-20261202.113502-2-spm.zip",
+            checksum: "dab42985ba2faa1cfdeb454e2cdcadd3e68e731884d21356c9c0fc07a0f88faf"
         )
     ]
 )
